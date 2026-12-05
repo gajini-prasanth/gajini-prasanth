@@ -2,23 +2,28 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=190&section=header&text=Gajini%20Prasanth&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Gajini%20Prasanth&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Software%20Engineer&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://github.com/gajini-prasanth"><img src="https://komarev.com/ghpvc/?username=gajini-prasanth&style=for-the-badge&color=2563eb" alt="Profile views" /></a>
 <a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&color=0891b2" alt="GitHub followers" /></a>
-<a href="https://github.com/gajini-prasanth?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-7c3aed?style=for-the-badge&logo=github" alt="Explore projects" /></a>
+<a href="https://github.com/gajini-prasanth?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-7c3aed?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
 
 </div>
 
-## About Me
+## 👋 About Me
 
-- 🎓 Computer Science and Engineering student, graduating in 2027.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.
-- ☕ Building backend applications with Java, Spring Boot, and Python.
-- 🧪 Exploring software testing, test automation, and API quality engineering.
-- 🔬 Interested in research-driven development and practical AI applications.
+I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunthar Engineering College, graduating in 2027. I build Java-based applications, backend services, and practical AI solutions.
 
-## Featured Projects
+- ☕ Focused on Java 17, Spring Boot, Spring MVC, REST APIs, JDBC, and MySQL.
+- 🌐 Experienced with JSP, Servlets, JSTL, HTML, CSS, and JavaScript.
+- 🧪 Interested in software testing, Selenium automation, API testing, and quality engineering.
+- 🤖 Exploring machine learning, deep learning, computer vision, and RAG-based applications.
+- 🚀 Familiar with Docker, Docker Compose, GitHub Actions, CI/CD, AWS EC2, and Azure.
+- 📄 Author of an accepted ICAESEM 2026 research paper.
+
+**Career interests:** Java Developer · Java Full Stack Developer · Backend Developer · Software Developer
+
+## 🧩 Featured Projects
 
 <table>
 <tr>
@@ -26,9 +31,9 @@
 
 ### 🔍 Multi-Feature Deepfake Detection
 
-Research-oriented deep learning framework for detecting AI-generated images and manipulated media using complementary visual features.
+A research-focused deep learning framework for detecting AI-generated images and manipulated media through multiple complementary visual feature streams.
 
-**Stack:** Python · PyTorch · Deep Learning · Computer Vision
+**Technologies:** Python · PyTorch · Deep Learning · Computer Vision
 
 <a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection">View repository →</a>
 
@@ -37,9 +42,9 @@ Research-oriented deep learning framework for detecting AI-generated images and 
 
 ### 💻 GP-OS
 
-Lightweight operating-system project focused on efficient resource usage on lower-specification computers.
+A lightweight desktop operating-system project with a custom interface, boot and login screens, system settings, and essential applications.
 
-**Focus:** Operating Systems · System Programming
+**Focus:** OS customization · System configuration · Performance optimization
 
 <a href="https://github.com/gajini-prasanth/GP-OS">View repository →</a>
 
@@ -48,20 +53,20 @@ Lightweight operating-system project focused on efficient resource usage on lowe
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ DressGuard AI
+### 🚗 Go Ride
 
-AI-powered student dress-code monitoring concept combining visual detection, OCR, object tracking, and administrative workflows.
+A safety-aware ride-sharing framework designed around route-corridor matching, user verification, GPS tracking, and emergency SOS.
 
-**Stack:** YOLOv11 · FastAPI · PaddleOCR · Spring Boot · Flutter · MySQL
+**Status:** Research paper accepted at ICAESEM 2026. Paper ID: 2610025.
 
 </td>
 <td width="50%" valign="top">
 
-### 🚘 Safe Drive 360
+### 📄 CAPA Document Intelligence System
 
-Road-safety solution focused on accident detection and emergency response to support safer journeys.
+A Retrieval-Augmented Generation (RAG) application for document retrieval and question answering, with responses grounded in source documents.
 
-**Focus:** IoT · Sensors · Embedded Systems · AI
+**Technologies:** RAG · Document Retrieval · Question Answering
 
 </td>
 </tr>
@@ -70,52 +75,109 @@ Road-safety solution focused on accident detection and emergency response to sup
 
 ### 📚 SkillHubX
 
-Learning-platform concept with programming practice, automated evaluation, and student management features.
+A database-driven online assessment platform with MCQ, coding, and debugging assessments, role-based access, weighted grading, autosave, and exam recovery.
 
-**Stack:** Java · JSP · MySQL · HTML · CSS · JavaScript
+**Technologies:** Java 17 · Spring Boot · MySQL · JSP · Docker · AWS EC2 · GitHub Actions
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Current Learning
+### 🧑‍💻 G-LMS
 
-Building skills in machine learning engineering, computer vision, backend development, and software test automation.
+A web-based competitive coding and learning platform with Admin and Student modules, coding challenges, assessments, leaderboards, analytics, and automated score evaluation.
+
+**Technologies:** Java · JSP · JDBC · MySQL · Maven · JavaScript
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ DressGuard AI
+
+An AI-powered student dress-code monitoring system concept combining uniform and ID-card detection, OCR, object tracking, and administrative workflows.
+
+**Technologies:** YOLOv11 · FastAPI · PaddleOCR · Spring Boot · Flutter · MySQL
+
+</td>
+<td width="50%" valign="top">
+
+### 🚘 Safe Drive 360
+
+A road-safety concept focused on accident detection and emergency response. Winner of the Aidea Innovation Event 2025.
+
+**Focus:** IoT · Sensors · Embedded Systems · Road Safety
 
 </td>
 </tr>
 </table>
 
-## Tech Stack
+## 🛠️ Technical Skills
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,c" alt="Java, Python, JavaScript, C" />
+<img src="https://skillicons.dev/icons?i=java,python,js,c" alt="Java, Python, JavaScript and C" />
 
-**Backend, Databases & Tools**
+**Backend and Web Development**
 
-<img src="https://skillicons.dev/icons?i=spring,fastapi,mysql,html,css,docker,git,github,postman" alt="Spring, FastAPI, MySQL, HTML, CSS, Docker, Git, GitHub, Postman" />
+<img src="https://skillicons.dev/icons?i=spring,html,css,maven" alt="Spring, HTML, CSS and Maven" />
 
-**AI, ML & Computer Vision**
+**Databases, Cloud and DevOps**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV, Scikit-learn" />
+<img src="https://skillicons.dev/icons?i=mysql,docker,aws,azure,git,github,githubactions" alt="MySQL, Docker, AWS, Azure, Git, GitHub and GitHub Actions" />
 
-**Testing**
+**AI, Machine Learning and Computer Vision**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV and Scikit-learn" />
+
+**Testing and API Tools**
 
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
 <img src="https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge" alt="TestNG" />
 
 </div>
 
-## Achievements
+## 💼 Internship Experience
 
+| Role | Organization | Period |
+|---|---|---|
+| Product Development Intern | ECLearnix Edtech Private Limited, Coimbatore | Oct 2026 |
+| Software Testing Intern | PRAM Edu | Dec 2025 – Feb 2026 |
+| Java Development Intern | Ediglobe | Oct 2025 – Dec 2025 |
+| Graphic Designer | YHills | Jul 2025 – Aug 2025 |
+| Data Science Intern | Nexus, Coimbatore | Dec 2023 – Mar 2024 |
+
+**Experience highlights**
+- Tested web and mobile application workflows, documented defects, and suggested usability improvements.
+- Performed manual, functional, and API testing using Selenium WebDriver, Postman, JUnit, and TestNG.
+- Developed Java modules using Core Java, OOP, JDBC, and SQL.
+- Worked with Python, data analysis, and machine learning workflows.
+- Created digital content and promotional creatives.
+
+## 🎓 Education
+
+**B.E. Computer Science and Engineering**  
+Erode Sengunthar Engineering College, Erode  
+Expected graduation: 2027
+
+## 🏆 Achievements and Certifications
+
+- 📄 Research paper accepted at ICAESEM 2026 for Go Ride. Paper ID: 2610025.
+- 🏅 Certificate of Merit, Naukri Campus Young Turks 2026. 99.83 percentile.
 - 🥇 Winner, Aidea Innovation Event 2025 for Safe Drive 360.
-- 🏆 First Prize, SDG Award at KPR Engineering College.
-- 🚦 Participant, Road Safety Hackathon 2026, IIT Madras.
+- 🏆 First Prize, SDG Award, KPR Engineering College.
+- 🚦 Participant, Road Safety Hackathon 2026, AI in Road Safety theme.
+- 💡 Participant, Code For Bharat Season 2 Hackathon.
+- 🔬 Participant, Students' Research Conclave 3.0.
+- 📘 Introduction to Java and Object-Oriented Programming, Saylor Academy.
+- 📘 LinkedIn Learning: Test Automation with Selenium WebDriver for Java, Learning Selenium, CRUD Operations in MongoDB, and SQL Practice.
+- 📘 Placement Preparation Certification Course, Internshala Trainings.
 
-## GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -127,7 +189,7 @@ Building skills in machine learning engineering, computer vision, backend develo
 
 </div>
 
-## Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -135,11 +197,13 @@ Building skills in machine learning engineering, computer vision, backend develo
 <a href="mailto:gajiniprasanth291@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
+📍 Tamil Nadu, India · Open to relocation
+
 </div>
 
 <div align="center">
 
-*Thanks for visiting my profile. Feel free to explore my work and connect!*
+*Thanks for visiting my profile. Feel free to explore my projects and connect!*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=100&section=footer" width="100%" />
 

@@ -8,7 +8,13 @@
 <a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&color=0891b2" alt="GitHub followers" /></a>
 <a href="https://github.com/gajini-prasanth?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-7c3aed?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
 
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+%26+Spring+Boot+Developer;Building+Backend+Applications;Exploring+AI%2FML+%26+Computer+Vision;Learning+%7C+Building+%7C+Improving" alt="Animated introduction" />
+
 </div>
+
+---
 
 ## 👋 About Me
 
@@ -21,9 +27,24 @@ I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunth
 - 🚀 Familiar with Docker, Docker Compose, GitHub Actions, CI/CD, AWS EC2, and Azure.
 - 📄 Author of an accepted ICAESEM 2026 research paper.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><h3>☕ Java</h3><sub>Backend Development</sub></td>
+<td align="center"><h3>🤖 AI / ML</h3><sub>Applied Intelligence</sub></td>
+<td align="center"><h3>🧪 Testing</h3><sub>Quality Engineering</sub></td>
+<td align="center"><h3>🚀 DevOps</h3><sub>Build & Deployment</sub></td>
+</tr>
+</table>
+
+</div>
+
 **Career interests:** Java Developer · Java Full Stack Developer · Backend Developer · Software Developer
 
-## 🧩 Featured Projects
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -35,7 +56,7 @@ A research-focused deep learning framework for detecting AI-generated images and
 
 **Technologies:** Python · PyTorch · Deep Learning · Computer Vision
 
-<a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection">View repository →</a>
+<a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection"><img src="https://img.shields.io/badge/OPEN%20SOURCE-View%20Project-2563eb?style=for-the-badge&logo=github" alt="View Deepfake Detection project" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -46,7 +67,7 @@ A lightweight desktop operating-system project with a custom interface, boot and
 
 **Focus:** OS customization · System configuration · Performance optimization
 
-<a href="https://github.com/gajini-prasanth/GP-OS">View repository →</a>
+<a href="https://github.com/gajini-prasanth/GP-OS"><img src="https://img.shields.io/badge/OPEN%20SOURCE-View%20Project-2563eb?style=for-the-badge&logo=github" alt="View GP-OS project" /></a>
 
 </td>
 </tr>
@@ -112,6 +133,8 @@ A road-safety concept focused on accident detection and emergency response. Winn
 </tr>
 </table>
 
+---
+
 ## 🛠️ Technical Skills
 
 <div align="center">
@@ -141,6 +164,8 @@ A road-safety concept focused on accident detection and emergency response. Winn
 
 </div>
 
+---
+
 ## 💼 Internship Experience
 
 | Role | Organization | Period |
@@ -158,11 +183,15 @@ A road-safety concept focused on accident detection and emergency response. Winn
 - Worked with Python, data analysis, and machine learning workflows.
 - Created digital content and promotional creatives.
 
+---
+
 ## 🎓 Education
 
 **B.E. Computer Science and Engineering**  
 Erode Sengunthar Engineering College, Erode  
 Expected graduation: 2027
+
+---
 
 ## 🏆 Achievements and Certifications
 
@@ -177,6 +206,8 @@ Expected graduation: 2027
 - 📘 LinkedIn Learning: Test Automation with Selenium WebDriver for Java, Learning Selenium, CRUD Operations in MongoDB, and SQL Practice.
 - 📘 Placement Preparation Certification Course, Internshala Trainings.
 
+---
+
 ## 📊 GitHub Activity
 
 <div align="center">
@@ -188,6 +219,8 @@ Expected graduation: 2027
 <a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/Contribution%20History-View%20on%20GitHub-181717?style=for-the-badge&logo=github" alt="View contribution history on GitHub" /></a>
 
 </div>
+
+---
 
 ## 🤝 Connect With Me
 

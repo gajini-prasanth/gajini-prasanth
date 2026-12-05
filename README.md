@@ -115,14 +115,15 @@ Building skills in machine learning engineering, computer vision, backend develo
 - 🏆 First Prize, SDG Award at KPR Engineering College.
 - 🚦 Participant, Road Safety Hackathon 2026, IIT Madras.
 
-## GitHub Statistics
+## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gajini-prasanth&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gajini-prasanth&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<a href="https://github.com/gajini-prasanth?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-Explore-2563eb?style=for-the-badge&logo=github" alt="Explore public repositories" /></a>
+<a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&label=Followers&color=0891b2" alt="GitHub followers" /></a>
+<a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection"><img src="https://img.shields.io/github/stars/gajini-prasanth/multi_feature_deepfake_detection?style=for-the-badge&logo=github&label=Deepfake%20Detection%20Stars&color=7c3aed" alt="Deepfake detection repository stars" /></a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gajini-prasanth&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph" />
+<a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/Contribution%20History-View%20on%20GitHub-181717?style=for-the-badge&logo=github" alt="View contribution history on GitHub" /></a>
 
 </div>
 

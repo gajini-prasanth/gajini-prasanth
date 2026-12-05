@@ -1,120 +1,145 @@
-<!--
-  Profile README for gajini-prasanth
-  Keep project descriptions and repository links aligned with their current public status.
--->
+<!-- Profile README for gajini-prasanth -->
 
 <div align="center">
 
-# Hi, I'm Gajini Prasanth 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=190&section=header&text=Gajini%20Prasanth&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
 
-### Software Developer | AI/ML Enthusiast | Java Developer
-
-Building practical software, intelligent applications, and research-driven solutions.
-
-[![GitHub](https://img.shields.io/badge/GitHub-gajini--prasanth-181717?style=for-the-badge&logo=github)](https://github.com/gajini-prasanth)
-[![Repositories](https://img.shields.io/badge/Explore-My%20Projects-2563eb?style=for-the-badge&logo=github)](https://github.com/gajini-prasanth?tab=repositories)
+<a href="https://github.com/gajini-prasanth"><img src="https://komarev.com/ghpvc/?username=gajini-prasanth&style=for-the-badge&color=2563eb" alt="Profile views" /></a>
+<a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&color=0891b2" alt="GitHub followers" /></a>
+<a href="https://github.com/gajini-prasanth?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-7c3aed?style=for-the-badge&logo=github" alt="Explore projects" /></a>
 
 </div>
 
----
+## About Me
 
-## 👨‍💻 About Me
+- 🎓 Computer Science and Engineering student, graduating in 2027.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.
+- ☕ Building backend applications with Java, Spring Boot, and Python.
+- 🧪 Exploring software testing, test automation, and API quality engineering.
+- 🔬 Interested in research-driven development and practical AI applications.
 
-- 🎓 Computer Science and Engineering student.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Deep Learning.
-- ☕ Working with Java, Spring Boot, Python, and backend development.
-- 🧪 Interested in software testing, automation, and quality engineering.
-- 🔬 Exploring computer vision, Generative AI, and research-oriented development.
-- 🚀 I enjoy turning ideas into working prototypes and useful software.
+## Featured Projects
 
-## 🚀 Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🔍 [Multi-Feature Deepfake Detection](https://github.com/gajini-prasanth/multi_feature_deepfake_detection)
-A research-focused deep learning project for detecting AI-generated images and manipulated media through complementary visual feature streams.
+### 🔍 Multi-Feature Deepfake Detection
 
-**Technology:** Python · PyTorch · Deep Learning · Computer Vision
+Research-oriented deep learning framework for detecting AI-generated images and manipulated media using complementary visual features.
+
+**Stack:** Python · PyTorch · Deep Learning · Computer Vision
+
+<a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 GP-OS
+
+Lightweight operating-system project focused on efficient resource usage on lower-specification computers.
+
+**Focus:** Operating Systems · System Programming
+
+<a href="https://github.com/gajini-prasanth/GP-OS">View repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛡️ DressGuard AI
-An AI-powered student dress-code monitoring system concept combining visual detection, OCR, object tracking, and administrative workflows.
 
-**Technology:** YOLOv11 · FastAPI · PaddleOCR · Spring Boot · Flutter · MySQL
+AI-powered student dress-code monitoring concept combining visual detection, OCR, object tracking, and administrative workflows.
 
-> Project link will be added when its public repository is available.
+**Stack:** YOLOv11 · FastAPI · PaddleOCR · Spring Boot · Flutter · MySQL
+
+</td>
+<td width="50%" valign="top">
 
 ### 🚘 Safe Drive 360
-A road-safety solution focused on accident detection and emergency response, designed to support safer journeys.
 
-**Technology:** IoT · Sensors · Embedded Systems · AI
+Road-safety solution focused on accident detection and emergency response to support safer journeys.
 
-> Project link will be added when its public repository is available.
+**Focus:** IoT · Sensors · Embedded Systems · AI
 
-### 💻 [GP-OS](https://github.com/gajini-prasanth/GP-OS)
-A lightweight operating-system project with a focus on efficient resource usage on lower-specification computers.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 📚 SkillHubX
-A learning-platform concept with programming practice, automated evaluation, and student management features.
 
-**Technology:** Java · JSP · MySQL · HTML · CSS · JavaScript
+Learning-platform concept with programming practice, automated evaluation, and student management features.
 
-> Project link will be added when its public repository is available.
+**Stack:** Java · JSP · MySQL · HTML · CSS · JavaScript
 
-## 🧰 Tech Stack
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Current Learning
+
+Building skills in machine learning engineering, computer vision, backend development, and software test automation.
+
+</td>
+</tr>
+</table>
+
+## Tech Stack
+
+<div align="center">
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+<img src="https://skillicons.dev/icons?i=java,python,js,c" alt="Java, Python, JavaScript, C" />
 
-**Backend and Databases**
+**Backend, Databases & Tools**
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=spring,fastapi,mysql,html,css,docker,git,github,postman" alt="Spring, FastAPI, MySQL, HTML, CSS, Docker, Git, GitHub, Postman" />
 
-**AI / ML**
+**AI, ML & Computer Vision**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV, Scikit-learn" />
 
-**Testing and Tools**
+**Testing**
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## 🏆 Achievements
-
-- 🥇 Winner – Aidea Innovation Event 2025 for Safe Drive 360.
-- 🥇 First Prize – SDG Award, KPR Engineering College.
-- 🚦 Participant – Road Safety Hackathon 2026, IIT Madras.
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gajini-prasanth&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gajini-prasanth&layout=compact&hide_border=true&theme=tokyonight)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=gajini-prasanth&theme=tokyo-night&hide_border=true)
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
+<img src="https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge" alt="TestNG" />
 
 </div>
 
-## 🤝 Connect
+## Achievements
 
-- GitHub: [@gajini-prasanth](https://github.com/gajini-prasanth)
-- LinkedIn: (https://www.linkedin.com/in/gajini-prasanth-g)
-- Email:gajiniprasanth291@gmail.com
+- 🥇 Winner, Aidea Innovation Event 2025 for Safe Drive 360.
+- 🏆 First Prize, SDG Award at KPR Engineering College.
+- 🚦 Participant, Road Safety Hackathon 2026, IIT Madras.
 
----
+## GitHub Statistics
 
 <div align="center">
 
-*Thanks for visiting my profile. Feel free to explore my repositories and connect!*
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gajini-prasanth&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gajini-prasanth&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gajini-prasanth&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph" />
+
+</div>
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/gajini-prasanth-g"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:gajiniprasanth291@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+</div>
+
+<div align="center">
+
+*Thanks for visiting my profile. Feel free to explore my work and connect!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=100&section=footer" width="100%" />
 
 </div>

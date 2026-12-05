@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Gajini%20Prasanth&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Software%20Engineer&descAlignY=58&descSize=16" width="100%" />
+<img src="https://raw.githubusercontent.com/gajini-prasanth/gajini-prasanth/main/assets/glass-profile.svg" width="100%" alt="Glassmorphism profile banner for Gajini Prasanth" />
 
 <a href="https://github.com/gajini-prasanth"><img src="https://komarev.com/ghpvc/?username=gajini-prasanth&style=for-the-badge&color=2563eb" alt="Profile views" /></a>
 <a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&color=0891b2" alt="GitHub followers" /></a>
@@ -29,14 +29,7 @@ I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunth
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center"><h3>☕ Java</h3><sub>Backend Development</sub></td>
-<td align="center"><h3>🤖 AI / ML</h3><sub>Applied Intelligence</sub></td>
-<td align="center"><h3>🧪 Testing</h3><sub>Quality Engineering</sub></td>
-<td align="center"><h3>🚀 DevOps</h3><sub>Build & Deployment</sub></td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/gajini-prasanth/gajini-prasanth/main/assets/glass-focus.svg" width="100%" alt="Glassmorphism cards for Java, AI and ML, Testing, and Cloud DevOps" />
 
 </div>
 
@@ -44,7 +37,7 @@ I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunth
 
 ---
 
-## 🚀 Featured Projects
+## ✨ Featured Projects
 
 <table>
 <tr>
@@ -135,7 +128,7 @@ A road-safety concept focused on accident detection and emergency response. Winn
 
 ---
 
-## 🛠️ Technical Skills
+## 🧊 Tech Stack
 
 <div align="center">
 

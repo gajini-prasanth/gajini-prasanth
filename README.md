@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gajini-prasanth/gajini-prasanth/main/assets/glass-profile.svg" width="100%" alt="Glassmorphism profile banner for Gajini Prasanth" />
+<img src="https://raw.githubusercontent.com/gajini-prasanth/gajini-prasanth/main/assets/glass-profile.svg" width="100%" alt="Profile banner for Gajini Prasanth" />
 
 <a href="https://github.com/gajini-prasanth"><img src="https://komarev.com/ghpvc/?username=gajini-prasanth&style=for-the-badge&color=2563eb" alt="Profile views" /></a>
 <a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&color=0891b2" alt="GitHub followers" /></a>
@@ -18,14 +18,14 @@
 
 ## 👋 About Me
 
-I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunthar Engineering College, graduating in 2027. I build Java-based applications, backend services, and practical AI solutions.
+I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunthar Engineering College, graduating in 2027. I build database-driven web applications, Java backend services, and practical software solutions.
 
-- ☕ Focused on Java 17, Spring Boot, Spring MVC, REST APIs, JDBC, and MySQL.
-- 🌐 Experienced with JSP, Servlets, JSTL, HTML, CSS, and JavaScript.
-- 🧪 Interested in software testing, Selenium automation, API testing, and quality engineering.
+- ☕ Focused on Java 17, Core Java, OOP, Collections, Multithreading, Spring Boot, Spring MVC, JDBC, REST APIs, and MySQL.
+- 🌐 Experienced with JSP, Servlets, JSTL, HTML5, CSS3, and JavaScript.
+- 🧪 Experienced in manual, functional, and API testing using Selenium WebDriver, Postman, JUnit, and TestNG.
+- 🚀 Deployed a containerized application on AWS EC2 using Docker Compose and GitHub Actions CI/CD.
 - 🤖 Exploring machine learning, deep learning, computer vision, and RAG-based applications.
-- 🚀 Familiar with Docker, Docker Compose, GitHub Actions, CI/CD, AWS EC2, and Azure.
-- 📄 Author of an accepted ICAESEM 2026 research paper.
+- 📄 Research author with one paper published in IRJAEH and another accepted for publication in Cross-Currents.
 
 <div align="center">
 
@@ -46,6 +46,35 @@ I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunth
 <tr>
 <td width="50%" valign="top">
 
+### 📚 SkillHubX - Online Assessment Platform
+
+A database-driven assessment platform with MCQ, coding, and debugging tests, four-level role-based access control, random question allocation, hidden and sample test cases, weighted grading, autosave, exam recovery, and live activity monitoring.
+
+**Technologies:** Java 17 · Spring Boot · MySQL · JSP · Docker · AWS EC2 · GitHub Actions
+
+</td>
+<td width="50%" valign="top">
+
+### 🧑‍💻 G-LMS - Competitive Coding Platform
+
+A web-based learning and coding platform with Admin and Student modules, coding challenges, assessments, leaderboards, analytics dashboards, and automated score evaluation.
+
+**Technologies:** Java · JSP · JDBC · MySQL · Maven · HTML · CSS · JavaScript
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚗 Go Ride - Safety-Aware Ride-Sharing Framework
+
+A ride-sharing framework designed around route-corridor matching, user verification, GPS tracking, and emergency SOS.
+
+**Publication:** Published in IRJAEH, Vol. 4, Issue 10 (October 2026). Also accepted at ICAESEM 2026, Paper ID: 2610025.
+
+</td>
+<td width="50%" valign="top">
+
 ### 🔍 Multi-Feature Deepfake Detection
 
 A research-focused deep learning framework for detecting AI-generated images and manipulated media through multiple complementary visual feature streams.
@@ -55,55 +84,42 @@ A research-focused deep learning framework for detecting AI-generated images and
 <a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection"><img src="https://img.shields.io/badge/OPEN%20SOURCE-View%20Project-2563eb?style=for-the-badge&logo=github" alt="View Deepfake Detection project" /></a>
 
 </td>
-<td width="50%" valign="top">
-
-### 💻 GP-OS
-
-A lightweight desktop operating-system project with a custom interface, boot and login screens, system settings, and essential applications.
-
-**Focus:** OS customization · System configuration · Performance optimization
-
-<a href="https://github.com/gajini-prasanth/GP-OS"><img src="https://img.shields.io/badge/OPEN%20SOURCE-View%20Project-2563eb?style=for-the-badge&logo=github" alt="View GP-OS project" /></a>
-
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🚗 Go Ride
-
-A safety-aware ride-sharing framework designed around route-corridor matching, user verification, GPS tracking, and emergency SOS.
-
-**Status:** Research paper accepted at ICAESEM 2026. Paper ID: 2610025.
-
-</td>
 <td width="50%" valign="top">
 
 ### 📄 CAPA Document Intelligence System
 
-A Retrieval-Augmented Generation (RAG) application for document retrieval and question answering, with responses grounded in source documents.
+A Retrieval-Augmented Generation (RAG) application that retrieves information from uploaded documents and answers questions using document content.
 
-**Technologies:** RAG · Document Retrieval · Question Answering
+**Focus:** RAG · Document Retrieval · Question Answering
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 E-Commerce Platform
+
+A Java web application with product listings, shopping cart, checkout, user accounts, order tracking, and admin product management.
+
+**Technologies:** Java · JDBC · MySQL · HTML · CSS · JavaScript
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📚 SkillHubX
+### 🛡️ SecureSight AI
 
-A database-driven online assessment platform with MCQ, coding, and debugging assessments, role-based access, weighted grading, autosave, and exam recovery.
-
-**Technologies:** Java 17 · Spring Boot · MySQL · JSP · Docker · AWS EC2 · GitHub Actions
+A browser extension for passive website security scanning with Critical, High, Medium, and Low risk scoring.
 
 </td>
 <td width="50%" valign="top">
 
-### 🧑‍💻 G-LMS
+### 💻 GP-OS
 
-A web-based competitive coding and learning platform with Admin and Student modules, coding challenges, assessments, leaderboards, analytics, and automated score evaluation.
+A lightweight custom desktop operating-system project with a focus on system configuration, interface design, and performance optimization.
 
-**Technologies:** Java · JSP · JDBC · MySQL · Maven · JavaScript
+<a href="https://github.com/gajini-prasanth/GP-OS"><img src="https://img.shields.io/badge/OPEN%20SOURCE-View%20Project-2563eb?style=for-the-badge&logo=github" alt="View GP-OS project" /></a>
 
 </td>
 </tr>
@@ -129,6 +145,8 @@ A road-safety concept focused on accident detection and emergency response. Winn
 </tr>
 </table>
 
+**Other projects:** E-Learning System · Question Paper Generator · Java Multi-client Chat Application.
+
 ---
 
 ## 🧊 Tech Stack
@@ -137,7 +155,7 @@ A road-safety concept focused on accident detection and emergency response. Winn
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,c" alt="Java, Python, JavaScript and C" />
+<img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python and JavaScript" />
 
 **Backend and Web Development**
 
@@ -145,7 +163,7 @@ A road-safety concept focused on accident detection and emergency response. Winn
 
 **Databases, Cloud and DevOps**
 
-<img src="https://skillicons.dev/icons?i=mysql,docker,aws,azure,git,github,githubactions" alt="MySQL, Docker, AWS, Azure, Git, GitHub and GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=mysql,docker,aws,git,github,githubactions" alt="MySQL, Docker, AWS, Git, GitHub and GitHub Actions" />
 
 **AI, Machine Learning and Computer Vision**
 
@@ -167,40 +185,56 @@ A road-safety concept focused on accident detection and emergency response. Winn
 | Role | Organization | Period |
 |---|---|---|
 | Product Development Intern | ECLearnix Edtech Private Limited, Coimbatore | Oct 2026 |
-| Software Testing Intern | PRAM Edu | Dec 2025 – Feb 2026 |
-| Java Development Intern | Ediglobe | Oct 2025 – Dec 2025 |
+| Software Testing Intern | PRAM Edu (Virtual) | Dec 2025 – Feb 2026 |
+| Java Development Intern | Ediglobe (Virtual) | Oct 2025 – Dec 2025 |
 | Graphic Designer | YHills | Jul 2025 – Aug 2025 |
 | Data Science Intern | Nexus, Coimbatore | Dec 2023 – Mar 2024 |
 
 **Experience highlights**
-- Tested web and mobile application workflows, documented defects, and suggested usability improvements.
+- Tested website and mobile application workflows, including navigation, registration forms, and event pages.
+- Documented defects with reproduction steps, expected and actual results, and severity.
 - Performed manual, functional, and API testing using Selenium WebDriver, Postman, JUnit, and TestNG.
 - Developed Java modules using Core Java, OOP, JDBC, and SQL.
 - Worked with Python, data analysis, and machine learning workflows.
-- Created digital content and promotional creatives.
 
 ---
 
 ## 🎓 Education
 
 **B.E. Computer Science and Engineering**  
-Erode Sengunthar Engineering College, Erode  
-Expected graduation: 2027
+Erode Sengunthar Engineering College (Autonomous), Erode  
+Expected graduation: 2027 · CGPA: 7.75
 
 ---
 
-## 🏆 Achievements and Certifications
+## 📄 Research Publications
 
-- 📄 Research paper accepted at ICAESEM 2026 for Go Ride. Paper ID: 2610025.
+- **Go Ride: A Safety-Aware Route-Corridor Matching Framework for Peer-to-Peer Car and Bike Ride Sharing with Real-Time Tracking.** Gajini Prasanth G, Mohana Akshaya V S, Mohan Raj D, Samundeshwari S. International Research Journal on Advanced Engineering Hub (IRJAEH), Vol. 4, No. 10, October 2026. Published. DOI: [10.47392/IRJAEH.2026.0742](https://doi.org/10.47392/IRJAEH.2026.0742).
+- **A Multi-Feature Deep Learning Framework for Detecting AI-Generated Images and Deepfake Media.** Gajini Prasanth G (corresponding author), Mohana Akshaya V S, Mohan Raj D, Samundeshwari S. Cross-Currents: An International Peer-Reviewed Journal on Humanities and Social Sciences, Vol. 12, Issue 12, December 2026. ISSN 2394-451X. Accepted 09/12/2026, Manuscript No. CCIJHSS-44-2026. Publication scheduled for 30/12/2026.
+
+---
+
+## 🏆 Achievements
+
 - 🏅 Certificate of Merit, Naukri Campus Young Turks 2026. 99.83 percentile.
 - 🥇 Winner, Aidea Innovation Event 2025 for Safe Drive 360.
-- 🏆 First Prize, SDG Award, KPR Engineering College.
-- 🚦 Participant, Road Safety Hackathon 2026, AI in Road Safety theme.
-- 💡 Participant, Code For Bharat Season 2 Hackathon.
+- 🏆 First Prize, SDG Awards, KPR Institute of Engineering and Technology.
+- 🥇 First Prize, Paper Presentation and IdeaIgnite, Government College of Engineering, Dharmapuri.
+- 📄 Go Ride paper published in IRJAEH and accepted at ICAESEM 2026, Paper ID: 2610025.
+- 🚦 Participant, Road Safety Hackathon 2026.
+- 💡 Participant, Code For Bharat Season 2.
 - 🔬 Participant, Students' Research Conclave 3.0.
-- 📘 Introduction to Java and Object-Oriented Programming, Saylor Academy.
-- 📘 LinkedIn Learning: Test Automation with Selenium WebDriver for Java, Learning Selenium, CRUD Operations in MongoDB, and SQL Practice.
-- 📘 Placement Preparation Certification Course, Internshala Trainings.
+
+---
+
+## 📜 Certifications
+
+- Test Automation with Selenium WebDriver for Java
+- Docker Foundations Professional Certificate
+- HackerRank Java Certification
+- CRUD Operations in MongoDB
+- Introduction to Java and Object-Oriented Programming, Saylor Academy
+- Placement Preparation Certification Course, Internshala Trainings
 
 ---
 
@@ -212,7 +246,7 @@ Expected graduation: 2027
 <a href="https://github.com/gajini-prasanth?tab=followers"><img src="https://img.shields.io/github/followers/gajini-prasanth?style=for-the-badge&logo=github&label=Followers&color=0891b2" alt="GitHub followers" /></a>
 <a href="https://github.com/gajini-prasanth/multi_feature_deepfake_detection"><img src="https://img.shields.io/github/stars/gajini-prasanth/multi_feature_deepfake_detection?style=for-the-badge&logo=github&label=Deepfake%20Detection%20Stars&color=7c3aed" alt="Deepfake detection repository stars" /></a>
 
-<a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/Contribution%20History-View%20on%20GitHub-181717?style=for-the-badge&logo=github" alt="View contribution history on GitHub" /></a>
+<a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/Contribution%20History-View%20on%20GitHub-181717?style=for-the-badge&logo=github" alt="View contribution history" /></a>
 
 </div>
 
@@ -226,7 +260,8 @@ Expected graduation: 2027
 <a href="mailto:gajiniprasanth291@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/gajini-prasanth"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-📍 Tamil Nadu, India · Open to relocation
+📍 Tamil Nadu, India · Open to relocation  
+🗣️ Languages: English · Tamil · Telugu · Hindi
 
 </div>
 

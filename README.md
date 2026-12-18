@@ -29,7 +29,10 @@ I'm a final-year B.E. Computer Science and Engineering student at Erode Sengunth
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gajini-prasanth/gajini-prasanth/main/assets/glass-focus.svg" width="100%" alt="Glassmorphism cards for Java, AI and ML, Testing, and Cloud DevOps" />
+<img src="https://img.shields.io/badge/Java-Backend%20Engineering-2563eb?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Backend Engineering" />
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-Applied%20Intelligence-7c3aed?style=for-the-badge&logo=python&logoColor=white" alt="AI and Machine Learning" />
+<img src="https://img.shields.io/badge/Testing-Quality%20Engineering-16a34a?style=for-the-badge&logo=selenium&logoColor=white" alt="Software Testing and Quality Engineering" />
+<img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-Build%20%7C%20Deploy%20%7C%20Scale-0891b2?style=for-the-badge&logo=docker&logoColor=white" alt="Cloud and DevOps" />
 
 </div>
 
